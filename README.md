@@ -1,4 +1,6 @@
 # Marci for agents
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-marci-apps-marci-c3ab81b1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-marci-apps-marci-c3ab81b1)
+
 
 [Marci](https://getmarci.ai) is your own software: apps built around your life and work
 (to-dos, trackers, plans, budgets, shared spaces, games), on your phone and at
